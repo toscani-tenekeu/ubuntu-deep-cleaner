@@ -82,3 +82,7 @@ sudo ./scripts/uninstall.sh --purge
 > Ubuntu Deep Cleaner can remove packages, logs, Docker images and server configuration selected by the administrator.
 >
 > Keep the application bound to localhost, review every finding and maintain backups of important server data.
+
+## License
+
+Ubuntu Deep Cleaner is free software under the [Apache License 2.0](LICENSE).
